@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-// Sets the browser tab title and meta description for each page.
+// Sets the browser tab title, meta description and canonical address for each page.
 export default function usePageMeta(title, description) {
   useEffect(() => {
     document.title = title;
@@ -13,5 +13,13 @@ export default function usePageMeta(title, description) {
       }
       tag.setAttribute('content', description);
     }
+    // The official address of this page, for Google
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.setAttribute('rel', 'canonical');
+      document.head.appendChild(link);
+    }
+    link.setAttribute('href', `${window.location.origin}${window.location.pathname}`);
   }, [title, description]);
 }
