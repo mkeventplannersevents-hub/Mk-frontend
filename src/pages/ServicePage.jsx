@@ -115,7 +115,7 @@ export default function ServicePage() {
               <p className="section-kicker">{page.title}</p>
               <h2 id="svc-off-title">{page.offeringsHeading}</h2>
             </div>
-            <div className="svc-cards">
+            <div className="svc-cards"> 
               {page.offerings.map((o, i) => (
                 <article className="svc-card" key={i}>
                   <span className="svc-card-icon"><Check size={20} aria-hidden="true" /></span>
