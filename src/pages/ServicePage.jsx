@@ -133,7 +133,7 @@ export default function ServicePage() {
           <div className="container svc-why-grid">
             <div>
               <p className="section-kicker">{page.title}</p>
-              <h2 id="svc-why-title">Why Choose MK Event Planners?/h2>
+              <h2 id="svc-why-title">Why Choose MK Event Planners?</h2>
               <p className="svc-why-intro">Professional event services, reliable arrangements and attention to detail, making every occasion seamless and memorable.</p>
             </div>
             <ul className="svc-points">
