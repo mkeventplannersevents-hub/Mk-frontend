@@ -1601,3 +1601,13 @@ p { margin: 0; }
   .ab-value.in-focus { transform: translateY(-8px); border-color: var(--gold); background: rgba(255, 255, 255, .09); }
   .ab-value.in-focus .ab-value-icon { transform: rotate(360deg); background: var(--gold); color: var(--green-950); }
 }
+
+/* Bigger header logo on phones and tablets */
+@media (max-width: 960px) {
+  .navbar-logo .brand-img {
+    height: 48px;
+    transform: scale(1.8);
+    transform-origin: left center;
+  }
+  .navbar-logo { margin-left: 4px; }
+}
