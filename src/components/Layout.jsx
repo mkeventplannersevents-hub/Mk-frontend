@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar.jsx';
 import Footer from './Footer.jsx';
 import ChatBot from './ChatBot.jsx';
+import TouchFx from './TouchFx.jsx';
 
 function ScrollHandler() {
   const { pathname, hash } = useLocation();
@@ -25,6 +26,7 @@ export default function Layout() {
   return (
     <>
       <ScrollHandler />
+       <TouchFx />
       <Navbar />
       <main>
         <Outlet />
