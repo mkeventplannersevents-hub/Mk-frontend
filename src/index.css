@@ -1564,3 +1564,40 @@ p { margin: 0; }
     font-size: 13px; line-height: 1.35; color: var(--green-900);
   }
 }
+
+/* ============ Phones: the hover effects, played as you scroll ============ */
+@media (hover: none) {
+  /* Home gallery */
+  .hg-tile::before, .hg-tile::after { display: block; }
+  .hg-tile.in-focus { transform: translateY(-4px); box-shadow: 0 26px 46px -24px rgba(11, 36, 23, .85); }
+  .hg-tile.in-focus .hg-img { transform: scale(1.1); filter: saturate(1.15); }
+  .hg-tile.in-focus::before { animation: hg-shine .9s ease; }
+  .hg-tile.in-focus::after { opacity: .9; transform: none; }
+
+  /* Gallery page, service pages and decoration photo wall (caption stays under the photo) */
+  .g-tile .g-img, .g-tile .img-fallback, .deco-tile img, .deco-tile .img-fallback { transition: transform .5s ease, box-shadow .5s ease; }
+  .g-tile.in-focus .g-img, .g-tile.in-focus .img-fallback,
+  .deco-tile.in-focus img, .deco-tile.in-focus .img-fallback {
+    transform: translateY(-4px); box-shadow: 0 0 0 2px var(--gold), 0 20px 36px -20px rgba(11, 36, 23, .85);
+  }
+  .g-tile.in-focus .g-cap, .deco-tile.in-focus .deco-tile-cap { color: var(--gold-dark); }
+
+  /* Decoration themes */
+  .deco-theme.in-focus { box-shadow: 0 30px 60px -28px rgba(0, 0, 0, .85), 0 0 0 1px rgba(227, 194, 122, .7); }
+  .deco-theme.in-focus .deco-theme-img { transform: scale(1.1); }
+  .deco-theme.in-focus .deco-theme-shine { opacity: 1; }
+
+  /* Cards: lift and gold edge */
+  .service-card.in-focus, .post-card.in-focus, .svc-card.in-focus, .team-card.in-focus, .cm-card.in-focus,
+  .ab-member.in-focus, .ab-mv-card.in-focus, .ab-tl-card.in-focus, .deco-feature.in-focus {
+    transform: translateY(-6px); border-color: var(--gold); box-shadow: var(--shadow);
+  }
+  .post-card.in-focus .post-card-img img { transform: scale(1.06); }
+  .deco-feature.in-focus::before, .ab-mv-card.in-focus::before { opacity: 1; }
+  .deco-feature.in-focus::before { animation: deco-spin 3s linear infinite; }
+  .ab-mv-card.in-focus::before { animation: ab-border 3s linear infinite; }
+  .ab-member.in-focus .ab-photo img { transform: scale(1.1); }
+  .ab-member.in-focus .ab-photo::after { opacity: .9; transform: none; }
+  .ab-value.in-focus { transform: translateY(-8px); border-color: var(--gold); background: rgba(255, 255, 255, .09); }
+  .ab-value.in-focus .ab-value-icon { transform: rotate(360deg); background: var(--gold); color: var(--green-950); }
+}
