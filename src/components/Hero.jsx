@@ -8,14 +8,14 @@ export default function Hero() {
       <div className="hero-bg" aria-hidden="true" />
       <div className="container hero-inner">
         <div className="hero-copy">
-          <p className="eyebrow">PREMIUM CATERING SERVICES</p>
+          <p className="eyebrow">CATERING & EVENT MANAGEMENT SERVICES</p>
           <h1>
-            Delicious Food
+            Catering & Event Planners
             <br />
-            Beautiful Events
+            In Islamabad and Rawalpindi
           </h1>
           <p className="hero-sub">
-            We create memorable moments with exceptional food and flawless service.
+           From wedding catering and event decoration to corporate dinners and private gatherings, MK Event Planners takes care of your food, venue setup and guest service.
           </p>
           <span className="gold-rule" aria-hidden="true" />
           <Link to="/#contact" className="btn btn-gold">
