@@ -27,15 +27,14 @@ export default function Home() {
           </div>
           <div className="about-copy">
             <p className="section-kicker">About us</p>
-            <h2>We take care of the details so you can enjoy the day</h2>
+            <h2>Your Trusted Catering & Event Management Team</h2>
             <p>
-              MK Event Planners is a full-service catering and event company. From a family dinner to a
-              large wedding, our team plans, cooks, decorates and serves with the same care.
+             MK Event Planners provides catering, event management and decoration services across Islamabad and Rawalpindi. We arrange weddings, mehndi functions, corporate events and family gatherings, taking care of everything from food preparation to venue setup.
             </p>
             <ul className="check-list">
-              <li><Check size={18} aria-hidden="true" /> Custom menus for every taste and budget</li>
-              <li><Check size={18} aria-hidden="true" /> Catering, decoration and washrooms from one team</li>
-              <li><Check size={18} aria-hidden="true" /> Clear pricing with no surprises</li>
+              <li><Check size={18} aria-hidden="true" /> Custom catering menus to suit your budget</li>
+              <li><Check size={18} aria-hidden="true" /> Catering, decoration and portable washroom rentals</li>
+              <li><Check size={18} aria-hidden="true" /> Clear pricing and personalised event planning</li>
             </ul>
             <Link to="/about" className="btn btn-dark">
               Learn more about us <ArrowRight size={18} aria-hidden="true" />
@@ -48,8 +47,8 @@ export default function Home() {
       <section className="section services">
         <div className="container">
           <div className="section-head">
-            <p className="section-kicker">What we do</p>
-            <h2>Everything your event needs, in one place</h2>
+            <p className="section-kicker">Complete Catering &</p>
+            <h2>Event Management Services</h2>
           </div>
           <div className="services-grid">
             {SERVICES.map((s) => (
