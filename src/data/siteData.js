@@ -23,32 +23,32 @@ export const NAV_LINKS = [
 
 export const SERVICES = [
   {
-    key: 'events',
+    key: 'Event Planning & Catering',
     title: 'Events',
     to: '/services/events',
     icon: 'party',
-    text: 'Weddings, mehndi, corporate dinners and family gatherings. Full planning with catering and flawless service.',
+    text: 'Complete event planning and catering for weddings, mehndi functions, corporate dinners and family gatherings.',
   },
   {
-    key: 'washrooms',
+    key: 'Portable Washroom Rentals',
     title: 'Washrooms at Rent',
     to: '/services/washrooms',
     icon: 'bath',
-    text: 'Clean, well-maintained portable washroom units delivered, set up and serviced for your venue.',
+    text: 'Clean, well-maintained portable washrooms for weddings, outdoor events and private functions, with delivery and setup.',
   },
   {
-    key: 'decoration',
+    key: 'Wedding & Event Decoration',
     title: 'Decoration',
     to: '/services/decoration',
     icon: 'flower',
-    text: 'Stage, floral, lighting and table styling that turns your venue into the event you pictured.',
+    text: 'Wedding stages, floral arrangements, entrance decoration, lighting and table setups to suit your occasion.',
   },
   {
-    key: 'others',
+    key: 'Event Equipment Rentals',
     title: 'Others',
     to: '/services/others',
     icon: 'sparkles',
-    text: 'Tents, furniture, sound, lighting and more. Tell us what you need and we will arrange it.',
+    text: 'Tents, furniture, seating arrangements, sound systems and lighting for indoor and outdoor events.',
   },
 ];
 
