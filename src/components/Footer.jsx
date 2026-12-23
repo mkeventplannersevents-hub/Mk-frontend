@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <div className="container">© {new Date().getFullYear()} {SITE.name}. All rights reserved.</div>
+        <div className="container">© {new Date().getFullYear()} {SITE.name}. All rights reserved by (Absoltix Solutions).</div>
       </div>
     </footer>
   );
