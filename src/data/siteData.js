@@ -6,7 +6,7 @@ export const SITE = {
   phoneLink: '+92 300 6160393',
   whatsapp: '+92 300 6160393', 
   email: 'mkeventplanners.events@gmail.com',
-  address: 'Your business address here',
+  address: 'Orchard scheme  Near ZTBL bank islamabad',
   hours: 'Open every day, 9:00 AM – 9:00 PM',
 };
 
